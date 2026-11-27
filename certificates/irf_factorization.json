@@ -1,0 +1,129 @@
+{
+  "proof": "determinants of the graded seven-spin half-step with all 248 L and 80 B positions",
+  "sectors": [
+    [
+      0,
+      -1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      4,
+      -1
+    ],
+    [
+      14,
+      -1
+    ],
+    [
+      16,
+      1
+    ],
+    [
+      19,
+      -1
+    ],
+    [
+      17,
+      -1
+    ],
+    [
+      20,
+      1
+    ],
+    [
+      27,
+      -1
+    ],
+    [
+      49,
+      -1
+    ],
+    [
+      64,
+      2
+    ],
+    [
+      67,
+      -2
+    ],
+    [
+      65,
+      -2
+    ],
+    [
+      68,
+      2
+    ],
+    [
+      78,
+      0
+    ],
+    [
+      80,
+      0
+    ],
+    [
+      83,
+      0
+    ],
+    [
+      81,
+      0
+    ],
+    [
+      84,
+      0
+    ],
+    [
+      91,
+      0
+    ],
+    [
+      96,
+      0
+    ],
+    [
+      99,
+      0
+    ],
+    [
+      97,
+      0
+    ],
+    [
+      100,
+      0
+    ],
+    [
+      110,
+      0
+    ],
+    [
+      113,
+      0
+    ]
+  ],
+  "factor_blocks": {
+    "L": 23,
+    "B": 17,
+    "U": 7
+  },
+  "incidence_rank": 19,
+  "relation": "det L00 * det L11 = det L01 * det L10",
+  "regularity": "L(0)=I fixes the constant permutation sign",
+  "factorization": "Gaussian two-level gates; a residual zero-determinant-character block in SL(16) is a product of endpoint-controlled commutators; a controlled square-root recursion compiles arbitrary one-boundary gates into three-spin IRF gates.",
+  "sample": {
+    "s": "1/2",
+    "w": "1/96",
+    "endpoint_operations": 899,
+    "three_spin_gates_before_any_cancellations": 333811,
+    "test_field_for_compiler": "Q[z]/(z^8+1)"
+  }
+}

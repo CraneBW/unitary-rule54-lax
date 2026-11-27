@@ -1,0 +1,6 @@
+name = "Rule54"
+version = "0.1.0"
+defaultTargets = ["Rule54"]
+
+[[lean_lib]]
+name = "Rule54"

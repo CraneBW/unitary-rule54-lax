@@ -1,0 +1,99 @@
+{
+  "scope": "b*c=0. Trace polynomials apply also when a*d=0.",
+  "trace_encoding": "key N,p, array [i,j,m] contributes m*a^i*d^j to tr(U_N^p).",
+  "traces": {
+    "2,3": [
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        3
+      ]
+    ],
+    "4,2": [
+      [
+        8,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        4
+      ]
+    ],
+    "6,3": [
+      [
+        18,
+        0,
+        1
+      ],
+      [
+        0,
+        6,
+        3
+      ],
+      [
+        6,
+        0,
+        6
+      ]
+    ],
+    "10,10": [
+      [
+        100,
+        0,
+        1
+      ],
+      [
+        60,
+        0,
+        10
+      ],
+      [
+        20,
+        0,
+        10
+      ],
+      [
+        0,
+        20,
+        10
+      ],
+      [
+        25,
+        5,
+        40
+      ]
+    ]
+  },
+  "recovered_projective_moduli_on_invertible_triangular_faces": [
+    "a^4",
+    "d/a^3"
+  ],
+  "classification": "Complete on diagonal invertible faces. All triangular extensions are similar on each ring to the diagonal face if a,d are multiplicatively independent; on resonances their Jordan data may distinguish them.",
+  "cycle_grade": "4*C*length=N*length-A+9*D",
+  "dressing": "U(a/t,0,0,d*t^9)=t^(4*C-N)*t^Phi*U(a,0,0,d)*t^(-Phi)",
+  "Phi": "sum neighboring occupied pairs + passive ones - active ones + 4*passive isolated ones; odd targets active at the start",
+  "diagonal_transfer": {
+    "face": "diag(a,d), ad nonzero",
+    "constructor": "triangular.diagonal_transfer",
+    "eighth_root": "t^8=a*d",
+    "base_face": "diag(a*t,1/(a*t))",
+    "proved": "Floquet conservation at every even N; grade separation followed by the local word reduction",
+    "ring_spins_and_distinct_current_slope_pairs": {
+      "2": 2,
+      "4": 5,
+      "6": 8,
+      "8": 13,
+      "10": 18,
+      "12": 25,
+      "14": 32
+    },
+    "locality": "finite-depth dressing of the determinant-one row, not a new native six-spin formula matching the original Q6 normalization"
+  }
+}

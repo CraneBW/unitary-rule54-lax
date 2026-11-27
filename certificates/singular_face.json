@@ -1,0 +1,85 @@
+{
+  "domain": "a*d=b*c, including the zero matrix",
+  "rank_one_parametrization": [
+    "p*q",
+    "p*t",
+    "r*q",
+    "r*t"
+  ],
+  "spectral_curve": "affine spectral line, complete model P1",
+  "slope_entries": [
+    [
+      24,
+      6,
+      "-d"
+    ],
+    [
+      24,
+      22,
+      "b"
+    ],
+    [
+      26,
+      6,
+      "c"
+    ],
+    [
+      26,
+      22,
+      "-a"
+    ]
+  ],
+  "L": "I_64+u*sigma",
+  "L_inverse": "I_64-u*sigma",
+  "polynomial_density_restriction": "D^3*h/16 at D=0 equals 4*d^3*sigma",
+  "core_limit": {
+    "coordinate": "v=D^2*w at fixed E",
+    "spectral_pullback": "old u=D^3*E*w",
+    "denominator_valuation_multiplicities": {
+      "0": 152,
+      "1": 81,
+      "2": 15
+    },
+    "L_limit": "I_64-64*E^4*w*sigma(1,1,-E,-E)",
+    "lift_grades": [
+      -4,
+      -3,
+      -3,
+      -2
+    ],
+    "physical_grades": [
+      0,
+      -2,
+      2,
+      0
+    ]
+  },
+  "R": {
+    "P_uv": "W(u,v)-I_256 with frozen word 51",
+    "P_nilpotency": 3,
+    "W_nonzeros_generic": 288,
+    "P_nonzeros_generic": 32,
+    "P_squared_nonzeros_generic": 16,
+    "R_vu": "(I+P_uv)*(I-P_vu+P_vu^2)",
+    "determinant": 1,
+    "RLL_polynomial_shape": [
+      1024,
+      1024
+    ],
+    "YBE_polynomial_shape": [
+      4096,
+      4096
+    ]
+  },
+  "time": {
+    "all_positive_even_N_commute": true,
+    "generic_invertible_checked_ALU": "impossible for a regular endpoint-diagonal L for every singular face",
+    "face_rank": "k<2",
+    "rank_last_one": "6+k",
+    "rank_last_zero_upper_bound": "4+2*k",
+    "mixed_equality_would_require": "16*r1=8*(r0+r1)"
+  },
+  "arbitrary_order_connected_charges": "factorial logarithmic Taylor formula, outermost reflected contraction eigenvalue -d",
+  "python": "rule54.singular",
+  "tests": "tests/test_singular.py"
+}

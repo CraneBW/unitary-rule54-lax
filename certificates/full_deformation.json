@@ -1,0 +1,153 @@
+{
+  "format_version": 1,
+  "parameters": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "domain": "D=ad-bc nonzero",
+  "coordinates": {
+    "x": "-b*c",
+    "p": "a*d",
+    "D": "p+x",
+    "E": "D^2-p",
+    "J": "D^2*p-D^2+D*p-p^2",
+    "v": "u/(D*E)",
+    "sheet": "Y(0)=1"
+  },
+  "entries": "complex_core_elliptic.json.gz",
+  "curve": "complex_core_quartic.json",
+  "generic_core": {
+    "face": [
+      "1",
+      "1",
+      "-x",
+      "p"
+    ],
+    "L_nonzero": 248,
+    "B_nonzero": 80,
+    "polynomial_pool": 525,
+    "half_endpoints": 876,
+    "quadratic_field_coefficients_checked_per_endpoint": 2
+  },
+  "dispatch_in_order": [
+    [
+      "D=0",
+      "singular_lax and singular_r; regular endpoint-diagonal invertible ALU impossible; see singular_face.json"
+    ],
+    [
+      "a=d=0",
+      "flip_face.json"
+    ],
+    [
+      "D=1",
+      "det_plus_one.json"
+    ],
+    [
+      "a=0",
+      "reflect and invert the inverse-face row at -D*u"
+    ],
+    [
+      "b=0,c!=0",
+      "reflect and transpose the transposed-face row"
+    ],
+    [
+      "bc=0",
+      "boundary_x0.json.gz; grade-zero limit if b=c=0"
+    ],
+    [
+      "p=0",
+      "boundary_p0.json.gz"
+    ],
+    [
+      "(E=0 or J=0) and D=-1",
+      "det_minus_core.json"
+    ],
+    [
+      "E=0 or J=0",
+      "reflect and invert the inverse-face row at -D*u"
+    ],
+    [
+      "otherwise",
+      "complex_core_elliptic.json.gz"
+    ]
+  ],
+  "physical_transports": {
+    "affine_scale": "t=a for the (1,1,-x,p) core",
+    "offdiagonal_scale": "z^2=1/b",
+    "checked_L": "Equation (D) and the virtual conjugation by I+u*C_* in section 10",
+    "A": "P_KL^(-1) (B_2 B_1) P_LK",
+    "R_vu": "P_uv^(-1) W(u,v) W(v,u)^(-1) P_vu",
+    "A0_det": "D^(-32)",
+    "R00": "I_256",
+    "python": "rule54.physical_dressing"
+  },
+  "hard_support": {
+    "determinants": 49,
+    "size_range": [
+      2,
+      3
+    ],
+    "dressed_Q6_divergence_nonzero": [
+      192,
+      24
+    ],
+    "time_paths": 25,
+    "auxiliary_dimension": 16,
+    "regular_shift_schmidt_rank_at_four_cells": 256
+  },
+  "all_N": {
+    "positive_even": true,
+    "periodic_RLL": true,
+    "periodic_ALU": true,
+    "three_argument_Yang_Baxter": true,
+    "primitive_witness": "primitive_period.json",
+    "locality_bound": "9*16^2 < 4^6"
+  },
+  "intertwiner_cross_check": {
+    "face": [
+      "2",
+      "4",
+      "-5/4",
+      "17/2"
+    ],
+    "first_u": "-5137/500216",
+    "first_Y": "11350037504/3909625729",
+    "second_point": "osculating parabola at the first point",
+    "ALU_shape": [
+      256,
+      256
+    ],
+    "RLL_shape": [
+      1024,
+      1024
+    ],
+    "R_det_mod_1000003": 249659,
+    "periodic_spins": [
+      6,
+      8
+    ]
+  },
+  "geometric_exceptions": {
+    "D=1_real_rotations": "rational conic with w as in rotation_family.json",
+    "rank_one_stochastic": "b+c=1; independent polynomial row and unipotent R, no invertible ALU",
+    "singular_quartic": "normalize after removing square factors; square fibres split",
+    "gauge_invariants_generic": [
+      "a^4",
+      "b*c",
+      "d/a^3"
+    ],
+    "spectral_moduli": [
+      "-b*c",
+      "a*d"
+    ]
+  },
+  "singular_family": "singular_face.json",
+  "physical_genera": {
+    "U2": "r=|a|^2, D=exp(i*phi); for 0<r<1 and D!=1 the selected elliptic-core curve has genus one iff r!=cos(phi/2)^2; D=1 or r=0,1 rational",
+    "stochastic": "in the open square with nonzero determinant the selected curve has genus one iff b!=c; edges and the singular line use rational charts",
+    "curve_scope": "the same physical face can admit inequivalent Lax rows"
+  },
+  "higher_charge_normalization": "source_hierarchy.json"
+}

@@ -1,0 +1,26 @@
+{
+  "face": {
+    "a": 0,
+    "d": 0,
+    "constraint": "b*c != 0"
+  },
+  "coordinates": [
+    "b",
+    "c",
+    "u",
+    "v"
+  ],
+  "spectral_genus": 0,
+  "coupling": "16*(1-b*c)",
+  "bond_definition": "D(i,j,u) = I + u*coupling*Z_i*Z_j; one-based sites",
+  "L_1(u)": "D(3,5,u)*D(4,6,u)",
+  "B_1(u)": "inverse(U_1)*inverse(U_3)*D(3,5,u)",
+  "A_1(u)": "B_2(u)*B_1(u)",
+  "E_1(u)": "L_3(u)*L_1(u)",
+  "R_1(v,u)": "E_1(v)*inverse(E_1(u))",
+  "H_dimension": 128,
+  "RLL_dimension": 1024,
+  "R_equal_arguments": "I_256",
+  "YBE": "diagonal checked exchange, R(x,y) R(y,z) = R(x,z) on each auxiliary pair",
+  "logarithmic_derivative_order_n": "(-1)^(n-1)*(n-1)!*coupling^n*sum_i (Z_i*Z_(i+2))^n"
+}

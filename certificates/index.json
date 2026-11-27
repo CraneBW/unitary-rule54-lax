@@ -1,0 +1,810 @@
+{
+  "format_version": 2,
+  "reference": {
+    "tex": "references/2603.25424_src/DefRule54_SUBMITTED.tex",
+    "sha256": "c1cf470147a3e389c907c53a6b4390618b840a3357ec4d863cee3aeb6db8db40",
+    "supplement": "https://zenodo.org/records/19170399",
+    "notebook": "BulkIntegrability.nb",
+    "notebook_md5": "40027501f1c854bb5502b64879865bd0",
+    "notebook_license": "CC BY 4.0",
+    "source_tables": [
+      "q3.json",
+      "htilde.json",
+      "hhtilde.json",
+      "fixed_lax.json"
+    ]
+  },
+  "conventions": {
+    "matrix": "column inputs, most significant bit left",
+    "face_000_to_010": "gamma",
+    "reference_note": "The two ket examples following the deformation matrix exchange beta and gamma relative to column-vector convention.",
+    "period": "even-target layer times odd-target layer",
+    "glued_physical_dimension": 4,
+    "lax_auxiliary_dimension": 16,
+    "A": "B[2:6] B[1:5], one-based inclusive endpoints",
+    "rotation_spectral_points_are_in": "w, the rational uniformizer"
+  },
+  "gauges": {
+    "status": "proved",
+    "scope": "all even N, generic a*b*c != 0, projective similarity",
+    "moduli": [
+      "a^4",
+      "b*c",
+      "d/a^3"
+    ],
+    "dimension": 3,
+    "generators": [
+      "b -> b/z^2, c -> c*z^2",
+      "a -> eta*a, d -> d/eta, eta^4=1"
+    ]
+  },
+  "gauges_zero_a": {
+    "status": "proved",
+    "scope": "a=0, b*c nonzero",
+    "projective_invariants": [
+      "b*c",
+      "d^4"
+    ],
+    "lengths": [
+      2,
+      4,
+      6
+    ]
+  },
+  "triangular_gauges": {
+    "status": "proved",
+    "scope": "bc=0; on invertible faces projective spectra recover a^4 and d/a^3. Complete projective similarity on diagonal faces and for multiplicatively independent a,d.",
+    "certificate": "triangular_gauge.json",
+    "trace_lengths": [
+      2,
+      4,
+      6,
+      10
+    ]
+  },
+  "arbitrary_diagonal_conservation": {
+    "status": "proved",
+    "scope": "all complex diagonal faces with a*d nonzero, continuous spectral coordinate, every even N",
+    "method": "finite-depth conjugation of the determinant-one transfer, current conservation from finite word reduction",
+    "certificate": "triangular_gauge.json",
+    "tangent": "conjugate of the determinant-one Q6"
+  },
+  "Q6": {
+    "status": "proved",
+    "scope": "Q(a,b,c,d), all unwrapped even N>=6",
+    "basis_dimension": 1024,
+    "normalizing_entries": 66,
+    "nonzero_normalizing_entries": 18,
+    "commutator_minor": 958,
+    "det_mod_1009": 742,
+    "density_entries": 188,
+    "local_continuity": {
+      "dimension": 256,
+      "nonzero_difference_entries_before_divergence_subtraction": 1002,
+      "nonzero_current_entries": 156,
+      "nonzero_residual_entries": 0
+    },
+    "files": [
+      "q6_pivots.json",
+      "q3.json"
+    ]
+  },
+  "charges": {
+    "status": "proved",
+    "scope": "every logarithmic order of the regular commuting row on GL(2,C); source Q6, Q10, Q14 with their tabulated normalization",
+    "source_jets_through_order": 3,
+    "all_order_logarithmic_charge_range_bound": "4*n+2 original spins before periodic wrapping",
+    "mutual_commutation_all_orders": "all invertible faces, all even lengths",
+    "independence_at_all_orders": "all invertible nonmonomial faces by direct or reflected boundary contraction; explicit diagonal wall pairs on monomial faces",
+    "highest_range_witness": "charge_range.json",
+    "boost_identification_all_orders": "the boost of the constructed regular exchange; the unrestricted pointwise reading allows an explicit occupation counterexample",
+    "source_cubic_normalization": "constructive local normalization gives Q6,Q10,-2Q14 in the closed hierarchy on the generic field and every open real rotation; the three source operators commute on all GL2",
+    "normalization_certificate": "source_hierarchy.json"
+  },
+  "rotation_ALU": {
+    "status": "proved",
+    "scope": "independent deformation s and uniformizer w, all even N",
+    "formal_ring": "Q(s,w)",
+    "local_half_dimension": 128,
+    "nonzero_residual_entries": 0,
+    "curves": {
+      "u": "w/(1+A*w+B*w^2)",
+      "y": "(1-B*w^2)/(1+A*w+B*w^2)",
+      "G": "(1-A*u)^2-4*B*u^2",
+      "A": "32*(3+a^2)",
+      "B": "4096*a^2",
+      "discriminant": "65536*a^2",
+      "genus": 0,
+      "j": null,
+      "lower_auxiliary_bound_for_this_regular_transfer": 16
+    },
+    "regular_intertwiner_determinant": "det(A(0))=Delta^(-32)",
+    "files": [
+      "rotation_family.json"
+    ]
+  },
+  "determinant_hypersurfaces": {
+    "1": {
+      "status": "proved",
+      "scope": "all complex faces satisfying ad-bc=1, free w, all even N",
+      "coefficients": 2878,
+      "polynomial_terms": 36423,
+      "L_nonzero": 248,
+      "B_nonzero": 80,
+      "half_residual_shape": [
+        128,
+        128
+      ],
+      "half_residual_nonzero": 0,
+      "regularity": true,
+      "Q6_tangent": true,
+      "filename": "det_plus_one.json"
+    },
+    "-1": {
+      "status": "proved",
+      "scope": "all complex faces satisfying ad-bc=-1, free w, all even N",
+      "coefficients": 1104,
+      "polynomial_terms": 12098,
+      "L_nonzero": 248,
+      "B_nonzero": 80,
+      "half_residual_shape": [
+        128,
+        128
+      ],
+      "half_residual_nonzero": 0,
+      "regularity": true,
+      "Q6_tangent": true,
+      "filename": "det_minus_one.json"
+    }
+  },
+  "flip_face": {
+    "status": "proved",
+    "scope": "a=d=0, b*c nonzero; b,c,w,z all independent subject to nonvanishing; all even N",
+    "L": "factorized diagonal",
+    "ALU": true,
+    "RLL": true,
+    "Yang_Baxter": true,
+    "generic_invertibility": true,
+    "certificate": "flip_face.json"
+  },
+  "published_fibre": {
+    "status": "proved",
+    "scope": "Paletta-Prosen elliptic ALU on the whole published function field, all even N",
+    "params": [
+      "1/7",
+      "1/2",
+      "1/8",
+      "3/11"
+    ],
+    "curve_file": "fixed_curve.json",
+    "genus": 1,
+    "j": "2670043056017637981710141620604688230603426002617593398599428593/737690140547185707504940054813541424529159692323976910995456",
+    "H_and_ALU_nonzero_residual_entries": 0,
+    "det_mod_1009_at_u7_y373": {
+      "L": 302,
+      "B": 784,
+      "A": 355
+    },
+    "RLL_scope": "two independent points on the full elliptic curve",
+    "additional_exact_pair": {
+      "u": "1/6",
+      "v": "2/5",
+      "nonzero_residual_entries": 0,
+      "rank_witness": {
+        "p": 30011,
+        "sqrt_C": 4482,
+        "sqrt_D": 922,
+        "det": 9484
+      }
+    }
+  },
+  "other_elliptic_ALU_fibres": {
+    "fixed_alternative": {
+      "status": "proved",
+      "scope": "whole displayed elliptic curve at the given face, all even N",
+      "params": [
+        "1/7",
+        "1/2",
+        "1/8",
+        "3/11"
+      ],
+      "RLL": "two independent curve points",
+      "Yang_Baxter": "three independent curve points",
+      "genus": 1,
+      "j": "509175757370258456937193397288006526206711454019377784000266889/129860604231250896920095112917641585707064607524327084960000",
+      "filename": "fixed_alternative.json"
+    },
+    "complex_chart_2_3_4_7": {
+      "status": "proved",
+      "scope": "whole displayed elliptic curve at the given face, all even N",
+      "params": [
+        "2",
+        "3",
+        "4",
+        "7"
+      ],
+      "RLL": "two independent curve points",
+      "Yang_Baxter": "three independent curve points",
+      "genus": 1,
+      "j": "11801895321571776/39618912025",
+      "filename": "complex_chart_2_3_4_7.json"
+    },
+    "stochastic_b1_4_c1_3": {
+      "status": "proved",
+      "scope": "whole displayed elliptic curve at the given face, all even N",
+      "params": [
+        "2/3",
+        "1/4",
+        "1/3",
+        "3/4"
+      ],
+      "RLL": "two independent curve points",
+      "Yang_Baxter": "three independent curve points",
+      "genus": 1,
+      "j": "7412967933682827464932/5205721634571969",
+      "filename": "stochastic_b1_4_c1_3.json"
+    },
+    "stochastic_b1_2_c1_5": {
+      "status": "proved",
+      "scope": "whole displayed elliptic curve at the given face, all even N",
+      "params": [
+        "4/5",
+        "1/2",
+        "1/5",
+        "1/2"
+      ],
+      "RLL": "two independent curve points",
+      "Yang_Baxter": "three independent curve points",
+      "genus": 1,
+      "j": "153445757217913591204/13203102721610025",
+      "filename": "stochastic_b1_2_c1_5.json"
+    }
+  },
+  "RLL": {
+    "whole_spectral_plane_s_half": {
+      "status": "proved",
+      "scope": "independent w,z over Q at s=1/2; all even N",
+      "R_bidegree": [
+        48,
+        42
+      ],
+      "local_residual_bidegree_bound": [
+        78,
+        72
+      ],
+      "exact_grid": [
+        79,
+        73
+      ],
+      "grid_nodes": 5767,
+      "local_shape": [
+        1024,
+        1024
+      ],
+      "rank_witness": {
+        "x": 1,
+        "y": 301,
+        "p": 1000003,
+        "det": 817998
+      },
+      "file": "rotation_r_surface.json"
+    },
+    "whole_rotation_at_fixed_triple": {
+      "status": "proved",
+      "scope": "three unordered pairs of w=1/96,1/160,1/256, free s; all even N",
+      "R_degree": 188,
+      "local_residual_degree_bound": 312,
+      "integer_grid_nodes_per_pair": 313,
+      "rank_witnesses": {
+        "96_160": {
+          "s": 2,
+          "p": 1000003,
+          "det": 529432
+        },
+        "96_256": {
+          "s": 2,
+          "p": 1000003,
+          "det": 57199
+        },
+        "160_256": {
+          "s": 2,
+          "p": 1000003,
+          "det": 355492
+        }
+      }
+    },
+    "axes_and_diagonal": {
+      "status": "proved",
+      "scope": "any regular L, one spectral parameter zero or the two equal",
+      "formula": "R(w,0)=L_3(w)L_1(w); R(0,w)=R(w,0)^(-1); R(w,w)=I"
+    },
+    "joint_s_w_z": {
+      "status": "proved",
+      "scope": "s,w,z independent; all even N",
+      "closed_intertwiner": "W(w,z) W(z,w)^(-1)",
+      "invertibility": "W(0,0)=I_256",
+      "tangent_degree": [
+        98,
+        42
+      ],
+      "residual_degree": [
+        304,
+        132
+      ],
+      "exact_integer_grid": [
+        305,
+        133
+      ],
+      "number_of_nodes": 40565,
+      "finite_witness_spins": 18,
+      "cyclic_sectors": 81,
+      "periodic_dimension": 262144,
+      "injectivity_length_cells": 4,
+      "normal_MPS_length_bound_cells": 9,
+      "files": [
+        "rotation_tangent_r.json",
+        "period18.json"
+      ]
+    },
+    "full_complex_family": {
+      "status": "proved",
+      "scope": "two independent curve points at every invertible face, on its specified regular component; every positive even N",
+      "R": "dressed four-letter matrix ratio",
+      "formula": "full_deformation.json"
+    }
+  },
+  "elliptic_two_row_exchange": {
+    "status": "proved",
+    "scope": "two independent spectral points at each of five curves, all even N; three independent spectral points for Yang-Baxter",
+    "tangent_field": "Q(u)[y]/(y^2-G(u))",
+    "local_residual_nodes": {
+      "fixed_lax": 369,
+      "fixed_alternative": 134,
+      "complex_chart_2_3_4_7": 134,
+      "stochastic_b1_4_c1_3": 134,
+      "stochastic_b1_2_c1_5": 134
+    },
+    "total_nodes": 905,
+    "residual_degrees": {
+      "fixed_lax": 368,
+      "fixed_alternative": 133,
+      "complex_chart_2_3_4_7": 133,
+      "stochastic_b1_4_c1_3": 133,
+      "stochastic_b1_2_c1_5": 133
+    },
+    "spin_length": 18,
+    "sectors_per_face": 81,
+    "distinct_faces": 4,
+    "files": [
+      "elliptic_tangent_r.json",
+      "period18.json"
+    ]
+  },
+  "additional_exact_R_pairs": {
+    "status": "proved",
+    "scope": "elliptic rational triples and two rational determinant faces",
+    "certificate": "elliptic_triples.json",
+    "number_of_elliptic_fibres": 5,
+    "pairs_per_triple": 3,
+    "YBE_checked_rows_per_triple": 4096
+  },
+  "short_rings": {
+    "status": "proved",
+    "scope": "independent spectral arguments on all rotations, both full unit-determinant-sign hypersurfaces, and each listed elliptic fibre; N = 2,4,6",
+    "certificate": "short_ring_cyclicity.json",
+    "method": "separable characteristic polynomial of the sum of the half-period, translation, and soliton current",
+    "prime": 2521
+  },
+  "Yang_Baxter": {
+    "s_half_three_spectra": {
+      "status": "proved",
+      "scope": "three independent spectral variables, s=1/2, generic fused-word injectivity and diagonal normalization"
+    },
+    "whole_s_fixed_triple": {
+      "status": "proved",
+      "scope": "independent s and fixed triple 1/96,1/160,1/256",
+      "one_direct_check_size": [
+        4096,
+        4096
+      ]
+    },
+    "whole_s_three_spectra": {
+      "status": "proved",
+      "scope": "all independent s,x,y,z",
+      "normalization": "common vacuum e3 tensor e3",
+      "triple_injectivity_length_cells": 6
+    },
+    "full_complex_family": {
+      "status": "proved",
+      "scope": "all invertible faces; three independent spectral points",
+      "method": "six-cell regular word span, scalar determinant and value at triple origin"
+    }
+  },
+  "deformation_transport": {
+    "status": "proved",
+    "scope": "both diagonal-entry lifting and finite-depth off-diagonal physical dressing, including the native density",
+    "certificate": "deformation_lift.json",
+    "half_path_endpoints": 876,
+    "half_regular_positions": 52,
+    "transport_coordinates": [
+      "ad",
+      "bc"
+    ],
+    "all_invertible_diagonal_dressed_rows_commute": true,
+    "offdiagonal_dressing_tangent": "exactly h at the new physical face after an explicit virtual divergence correction"
+  },
+  "negative_determinant_core": {
+    "status": "proved",
+    "scope": "independent x,w,z on (2,3,x,(3*x-1)/2); all even lengths and three-spectral-parameter YBE; t and z dressing give the full generic determinant-minus-one chart and every determinant-minus-one unitary including separately treated endpoints",
+    "residual_degree": [
+      101,
+      96
+    ],
+    "exact_integer_grid": [
+      102,
+      97
+    ],
+    "total_nodes": 9894,
+    "period18_sectors": 81,
+    "period18_parameters": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "files": [
+      "det_minus_core.json",
+      "det_minus_tangent_r.json",
+      "deformation_lift.json"
+    ]
+  },
+  "balanced_unitary_phase": {
+    "status": "proved",
+    "scope": "elliptic row and commuting hierarchy for balanced-amplitude unitary faces with continuously variable determinant, with native ALU and RLL on (1,1,-q,q) and its diagonal-entry lifts",
+    "ALU_degree_q": 83,
+    "ALU_exact_spectral_fields": 84,
+    "tangent_interpolation_degrees": [
+      58,
+      45
+    ],
+    "tangent_residual_bidegree": [
+      187,
+      149
+    ],
+    "tangent_grid": [
+      188,
+      150
+    ],
+    "tangent_nodes": 28200,
+    "period18_sectors": 81,
+    "three_spectrum_YBE": true,
+    "files": [
+      "balanced_phase_elliptic.json.gz",
+      "phase_tangent_r.json.gz"
+    ]
+  },
+  "stochastic_line": {
+    "status": "proved",
+    "scope": "continuous native elliptic Floquet intertwining on (1-q,1/4,q,3/4); all even N on regular charts",
+    "ALU_degree_q": 169,
+    "ALU_exact_spectral_fields": 170,
+    "files": [
+      "stochastic_quarter.json.gz"
+    ],
+    "RLL": "two independent spectral arguments",
+    "Yang_Baxter": "three independent spectral arguments",
+    "period_certificate": "primitive_period.json"
+  },
+  "generic_native_formal": {
+    "status": "proved",
+    "scope": "native four-variable Floquet-conserved logarithmic coefficients through order 12, including range 50 on sufficiently large rings",
+    "full_local_endpoints": 876,
+    "normalized_Jacobian": 301,
+    "parameters_on_chart": [
+      "b",
+      "c",
+      "p=a*d"
+    ],
+    "restore_a": "diagonal-entry lift t=a",
+    "max_order": 12,
+    "max_logarithmic_range": 50,
+    "certificate": "generic_jet_order12.json"
+  },
+  "generic_candidate_curve": {
+    "status": "proved",
+    "scope": "four-variable determinant chart defined by a 301-row jet recursion and an 8 by 8 quadratic fit",
+    "generic_genus": 1,
+    "nonsingularity_witness": [
+      "2",
+      "3",
+      "4",
+      "7"
+    ],
+    "full_nonperturbative_identity": "all 876 half-step positions, both coefficients; physical ALU and RLL by local transport",
+    "native_quartic_verified_through_order": 12,
+    "spectral_moduli": [
+      "x=-b*c",
+      "p=a*d"
+    ],
+    "legendre": "p*(Delta-1)^2/(Delta^2+Delta-2*p)^2",
+    "files": [
+      "complex_core_quartic.json"
+    ],
+    "additional_file": "complex_core_elliptic.json.gz"
+  },
+  "additional_open": [
+    "a finite list of parameter conditions for unrestricted triangular-to-diagonal Jordan equivalence simultaneously on all lengths at multiplicative resonances; there is an exact criterion on each ring",
+    "minimum depth among general multilayer face factorizations; two layers and monotone sweeps are excluded for every invertible nonmonomial face, and minimum auxiliary dimension for the stated transfer is exactly 16"
+  ],
+  "Lean": {
+    "version": "4.36.0",
+    "number_of_audited_theorems": 52,
+    "axiom_dependencies": {
+      "Rule54.train": [],
+      "Rule54.commutingTransfers": [],
+      "Rule54.sumAdd": [
+        "propext"
+      ],
+      "Rule54.sumZero": [
+        "propext"
+      ],
+      "Rule54.sumSwap": [
+        "propext"
+      ],
+      "Rule54.sumCongr": [],
+      "Rule54.traceCyclic": [
+        "propext"
+      ],
+      "Rule54.flipNeighbors": [],
+      "Rule54.activeChange": [],
+      "Rule54.weightSum": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.gaugeOrbit": [
+        "propext"
+      ],
+      "Rule54.momentRecovery": [],
+      "Rule54.regularBranch": [],
+      "Rule54.fixedDisc": [],
+      "Rule54.fixedNonsingular": [],
+      "Rule54.conicChart": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.conicDiscriminant": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.forcedPair": [
+        "propext"
+      ],
+      "Rule54.fixedJInvariant": [],
+      "Rule54.Finite.fixedQ6kernel": [
+        "propext"
+      ],
+      "Rule54.phaseWeight": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.doubleHalf": [
+        "propext"
+      ],
+      "Rule54.consecutiveRoots": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.rectangularRoots": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.scalarCentralizer": [
+        "propext"
+      ],
+      "Rule54.shiftRegister": [
+        "propext"
+      ],
+      "Rule54.flippedBond": [],
+      "Rule54.monomialHalf": [
+        "propext"
+      ],
+      "Rule54.diagonalBraid": [],
+      "Rule54.triangularDressing": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.cyclicCommutant": [],
+      "Rule54.boundaryRatio": [],
+      "Rule54.chargeRangePower": [
+        "propext"
+      ],
+      "Rule54.Lift.halfPathDegrees": [
+        "propext"
+      ],
+      "Rule54.Lift.shiftWeights": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.legendreComplement": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.stochasticBranch": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.legendreDiscriminant": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.rightEndpoint": [],
+      "Rule54.Dressing.leftEndpoint": [],
+      "Rule54.Dressing.physicalTimeDressing": [],
+      "Rule54.Dressing.fusionPotential": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.fiveCellCounting": [],
+      "Rule54.Dressing.primitiveContraction": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.inverseDivisors": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Finite.occupationWitness": [
+        "propext"
+      ],
+      "Rule54.Dressing.singularTimeRanks": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.singularMixedObstruction": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.stochasticLinearFactor": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Dressing.stochasticInverseBranch": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Rule54.Factor.determinantBalanceIncidence": [
+        "propext"
+      ],
+      "Rule54.Factor.controlledRootCount": []
+    },
+    "warnings": 0,
+    "sorry": 0,
+    "Classical.choice": 0,
+    "finite_kernel_check": "all 64 input columns, all 64 output rows at the published face, N=6"
+  },
+  "files": {
+    "balanced_phase_elliptic.json.gz": "b944644ae217602948d2bf75b0a620f5712409253f297cd9a6237d0b91c28b80",
+    "boundary_p0.json.gz": "13604c5dc5a5608919d1ec385f75e9842dd4d1251b6e8043dd60559834827a20",
+    "boundary_x0.json.gz": "0077feceebab08f0bd909a3aab42307287cc0bb622caefe4f5ec10e2eded3119",
+    "charge_range.json": "6b703fb9e17705df4eb4d58764553e3614a2bb1c38e61256e86d2e4311b7a9fa",
+    "complex_chart_2_3_4_7.json": "d6be1eac8273ae1bd9c8ae3cea7f3bc4d7c3400a4134a843062579cb041138ac",
+    "complex_core_elliptic.json.gz": "cc8790695ce0bd9a3ffc549e8dd2f5d183a2c61290eb6dd3dde3c93234016c11",
+    "complex_core_quartic.json": "87bdd98ba676ff3c4656f6e4cceb091d91cb5b5a5a3abb7e06d4f51c60040133",
+    "deformation_lift.json": "04bf233f5d7df59185080761a4fb54bcc0bdeb62e15b5a490efbf26dd821713e",
+    "det_minus_core.json": "e8a98d8af63c1b0b850ac6c2260855f33afc6bbccf40f2d497bf7192abac7026",
+    "det_minus_one.json": "94b1a91587b07cd7430b8c791b747f12af36c329c0c39330dbe19a5a1b1bb8d0",
+    "det_minus_tangent_r.json": "c20bc001c03fe8ee784b1598e8bdc92a89e522a2dc647e2cdc4fbc4bd367ac95",
+    "det_plus_one.json": "fa8aa077222fe8d1cb03652f809d653970a26f987e5b40d435fd8cd279263524",
+    "elliptic_pivots.json": "4b57ea73897eeb8a5b0308b14a7d32ac9e108ab9b6104e0b239218f58a405746",
+    "elliptic_tangent_r.json": "0ca01bfc4a1dce54f88a67b0fafb5d126ae1f5e3f8a31c821e1bfc005006f86f",
+    "elliptic_triples.json": "5f73025c662dcaa8567ff7dba330d167457bb76777f76a608ec37ff41b10070c",
+    "fixed_a.json": "63b0384cdf4b51dbaf73460d10ad8b973b3e730710dbfcffaf686ac7ff5ad2ba",
+    "fixed_alternative.json": "1e3ffdb2fd82543ac616bc08ee9cd9877c7b50aad7d97e52cc7f45767e1634f3",
+    "fixed_b.json": "ac9486a2d4b4c8b780076562b5f3c570679c8683c01723296bb01896e9506552",
+    "fixed_curve.json": "335c86afb58323be8b73faf29ac6c84b8a155a7e8ffb9c9437a8c76c27308d81",
+    "fixed_lax.json": "d1c99a3046a6107f2b011851055f9f40927f5850235e3a05193efb0b236556cd",
+    "fixed_r_pair.json": "a17514a98c5f984bdc6c54e97e9102de818f6e8251937ef05e207679bb81aa58",
+    "flip_face.json": "0d9456a3061548bd87946958851d41b988a349f1af249b00a23f0271c12dac88",
+    "full_deformation.json": "224790e2093513647d672f2decb8a1fe961b4009a25c1cf0806e2b5cb8b83743",
+    "generic_jet_order12.json": "299c237e4c96a238704e8ff9bf6e271d369818d68c19fc7ca7afb506418e0020",
+    "hhtilde.json": "13132fb32e7aa4ca9006af924b1e104bb67eae1b9081b55552d82bb524737927",
+    "htilde.json": "29e60556e7f88bb7be3b2d1bccde226ef567d993483e6f1cdb4dea67cc8d9085",
+    "irf_factorization.json": "6fc725b42e8e9e08a5e6812ba645b760f51fae872cf6503e6212d10b15eac988",
+    "period18.json": "14b864246890661f15c498d0a89b82648a4638729c0c04e76639d09b41f85dc8",
+    "phase_tangent_r.json.gz": "1a4096a2340324de858ad56e56c332edf6d59fc5ea047c100e55a5810253a62d",
+    "primitive_period.json": "c5c4b4e0defde27104c1f4600629df8b104f55300b1d0e36933091856099c967",
+    "q3.json": "9d6ed51f341171d83d7ac2b15dd978dda66d879bd63c9e9b795e32f97981388c",
+    "q6_pivots.json": "63be5662ddb06fe66d55d371a99289d6c0b64d8164e80f57db6ba6c512254347",
+    "r_pivots.json": "aad6c7a7297f887c03eb15a0b45cc858fa6b918bc1c2211ce42d4537a742e10a",
+    "reflection_family.json": "b5188ba4eb2c475c7a9ba30172dca8ffea47a3cd499c0a3358bf2a644d9c92a8",
+    "rotation_1_2.json": "8758f551b5b3059bc31529424b9bcbb1191c356808d06980189569b9a416c32a",
+    "rotation_1_3.json": "dfd903fec0911433fb3f8ab2d8b5c1d053821e973bc322ad9c91d973f037765e",
+    "rotation_2_3.json": "eca7a78b51300898216b44b2d27e956137741bd09e0e43b4f668603f1134b42c",
+    "rotation_family.json": "19a412ad084d656cdf51c8676abd606ab16a5104496ac664bb594c2cdbfa87a3",
+    "rotation_r_line.json.gz": "45c70038b3902aea7eaef8e617be83fa5312fc70d54649a41917dd3eb2d415b7",
+    "rotation_r_s_160_256.json": "2f56595c14caccd37a3f934de980ae5f5b20808c16f30a1c311a75e036ce8f59",
+    "rotation_r_s_96_160.json": "4b80095356be4ee1256c562e65bfbd3dceab7f27fd7428cc58f83d4dd3e6eb38",
+    "rotation_r_s_96_256.json": "11b2aca62a7f97c8973311a8444498c615d379d1e4fb48fa75095f992449908b",
+    "rotation_r_surface.json": "4ce7ff184bff7584661ee8b296aebf2b47692f8914d5df7057d50218e00b8494",
+    "rotation_tangent_r.json": "190d5b908afe2d2aa25446eb68219f1831f9946b86c2843e818e2a7ae4925519",
+    "short_ring_cyclicity.json": "4478666b5cd276d9f95842e4c15b1c830c6086906a0e7780bdba69a17b34c833",
+    "singular_face.json": "236bfcdaf5f7e7c7eecff37bb698d70e8aecbac2abadb2d7947e1579553bd4e6",
+    "source_hierarchy.json": "8640e7ae1a28c838cfc05a4ef1286a03e70b2dd17aafe651b01b78cf30b0ddd9",
+    "stochastic_b1_2_c1_5.json": "f52d191555d292f4a87eae23e56a0fb551d19619a3f71da2b9d4e42f41872ccc",
+    "stochastic_b1_4_c1_3.json": "5ca682f3db8d580858b908bd8dca40e94851d07dff2572814d64490087535a17",
+    "stochastic_quarter.json.gz": "4027d560d0e74206bfc659ed90a849a8878fc6b5f03576233dac3041f545d999",
+    "triangular_gauge.json": "b58cb5e8fd8d6ddce4d37700a81d0f136edeac8fd99de444438750586008e374"
+  },
+  "complete_complex_family": {
+    "status": "proved",
+    "scope": "every complex face with ad-bc nonzero, including all U(2) and all nonsingular column-stochastic faces, every positive even N",
+    "formula": "full_deformation.json",
+    "python": [
+      "complex_lax",
+      "complex_a",
+      "complex_r",
+      "physical_curve_value"
+    ],
+    "L_shape": [
+      64,
+      64
+    ],
+    "A_shape": [
+      64,
+      64
+    ],
+    "R_shape": [
+      256,
+      256
+    ],
+    "tangent": "published h entrywise",
+    "A0_determinant": "(ad-bc)^(-32)",
+    "R00": "identity of size 256",
+    "YBE": "three independent spectral arguments",
+    "method": "exact ALU, nine-cell primitive momentum, five-cell Pauli bound, regular shift, local dressing"
+  },
+  "primitive_period": {
+    "status": "proved",
+    "scope": "cyclic on all 54 primitive sectors of the 18-spin shifted half-period at each of five witnesses",
+    "dimension": 174720,
+    "window_cells": 5,
+    "pauli_rows_per_block_bound": 2304,
+    "permutation_coefficient_denominator": 4096,
+    "file": "primitive_period.json"
+  },
+  "source_conjecture": {
+    "status": "proved_for_the_regular_exchange",
+    "scope": "analytic continuation fixed by the constructed R, all GL(2,C)",
+    "pointwise_unrestricted": "a cubic perturbation of the Hamiltonian continuation changes Theta5 by the occupation charge V",
+    "witness": "<single even flip|[V,U]|vacuum> = c*a^(N-1)"
+  },
+  "singular_family": {
+    "status": "proved",
+    "scope": "every complex rank-one face and its zero limit, including the complete singular stochastic line",
+    "L": "I+u*sigma, four nonzero slope positions",
+    "R": "polynomial with determinant one",
+    "ALU": "unequal last-control block ranks forbid an invertible time exchange at every regular spectral point",
+    "all_even_periodic_commutation": true,
+    "independence": "d!=0",
+    "files": [
+      "singular_face.json"
+    ]
+  },
+  "short_face_factorization": {
+    "status": "proved",
+    "scope": "every physical regular tensor here, including rank-one limits, over a finite algebraic extension if dyadic roots are needed",
+    "endpoint_balance": "det M00 det M11=det M01 det M10",
+    "components": 27,
+    "block_determinants": 47,
+    "five_spin_factors": 4,
+    "three_spin_compiler": "short_face_gates",
+    "two_layer_obstruction": "all invertible nonmonomial faces",
+    "generic_regular_auxiliary_minimum": 16,
+    "certificate": "irf_factorization.json"
+  },
+  "pytest": {
+    "command": ".venv/bin/python -m pytest -v",
+    "passed": 107,
+    "seconds": "4744.79"
+  }
+}

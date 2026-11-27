@@ -1,0 +1,56 @@
+import Rule54
+#print axioms Rule54.train
+#print axioms Rule54.commutingTransfers
+#print axioms Rule54.sumAdd
+#print axioms Rule54.sumZero
+#print axioms Rule54.sumSwap
+#print axioms Rule54.sumCongr
+#print axioms Rule54.traceCyclic
+#print axioms Rule54.flipNeighbors
+#print axioms Rule54.activeChange
+#print axioms Rule54.weightSum
+#print axioms Rule54.gaugeOrbit
+#print axioms Rule54.momentRecovery
+#print axioms Rule54.regularBranch
+#print axioms Rule54.fixedDisc
+#print axioms Rule54.fixedNonsingular
+#print axioms Rule54.conicChart
+#print axioms Rule54.conicDiscriminant
+#print axioms Rule54.forcedPair
+#print axioms Rule54.fixedJInvariant
+#print axioms Rule54.Finite.fixedQ6kernel
+#print axioms Rule54.phaseWeight
+#print axioms Rule54.doubleHalf
+#print axioms Rule54.consecutiveRoots
+#print axioms Rule54.rectangularRoots
+#print axioms Rule54.scalarCentralizer
+#print axioms Rule54.shiftRegister
+#print axioms Rule54.flippedBond
+#print axioms Rule54.monomialHalf
+#print axioms Rule54.diagonalBraid
+#print axioms Rule54.triangularDressing
+#print axioms Rule54.cyclicCommutant
+#print axioms Rule54.boundaryRatio
+#print axioms Rule54.chargeRangePower
+#print axioms Rule54.Lift.halfPathDegrees
+#print axioms Rule54.Lift.shiftWeights
+
+#print axioms Rule54.legendreComplement
+#print axioms Rule54.stochasticBranch
+#print axioms Rule54.legendreDiscriminant
+
+#print axioms Rule54.Dressing.rightEndpoint
+#print axioms Rule54.Dressing.leftEndpoint
+#print axioms Rule54.Dressing.physicalTimeDressing
+#print axioms Rule54.Dressing.fusionPotential
+#print axioms Rule54.Dressing.fiveCellCounting
+#print axioms Rule54.Dressing.primitiveContraction
+#print axioms Rule54.Dressing.inverseDivisors
+
+#print axioms Rule54.Finite.occupationWitness
+#print axioms Rule54.Dressing.singularTimeRanks
+#print axioms Rule54.Dressing.singularMixedObstruction
+#print axioms Rule54.Dressing.stochasticLinearFactor
+#print axioms Rule54.Dressing.stochasticInverseBranch
+#print axioms Rule54.Factor.determinantBalanceIncidence
+#print axioms Rule54.Factor.controlledRootCount
